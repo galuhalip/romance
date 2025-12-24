@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Letter - Untukmu Sayang</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo"> Fera & Galuh</div>
+            <nav class="nav">
+                <a href="#letter">Surat Cinta</a>
+                <a href="#gallery">Galeri Kenangan</a>
+                <a href="#music">Musik Romantis</a>
+                <a href="#footer">Pesan Terakhir</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">To : Fera Febrianti Dewi</h1>
+            <p class="hero-subtitle"></p>
+            <button id="loveBtn" class="love-btn">Buka dongg 💌</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Surat Cinta -->
+        <section id="letter" class="letter-section">
+            <div class="container">
+                <h2 class="section-title">Sedikit Pesan</h2>
+                <p class="section-subtitle">Tolong dibaca yaa sayangkuuu</p>
+
+                <div class="letter-content">
+                    <div class="letter-paragraph">
+                        <p>Dear Fera Febrianti Dewi,</p>
+                    </div>
+                    <div class="letter-paragraph">
+                        <p>Dedekuuu, kita sama sama kangenn yaa sama sama pengenn banget bisa ketemuuu. Tapi kita juga
+                            sama sama tauu kalo kita sama sama punya kesibukan terssendiri.</p>
+                    </div>
+                    <div class="letter-paragraph">
+                        <p>Dedekuuu, aku sadar sejauh ini masih belum bisa buat jadi yg terbaik buat kamuuu belum bisaaa
+                            jadi seperti apaa yg kamuu inginkann dan masih memiliki banyakk sekali kekurangan.</p>
+                    </div>
+                    <div class="letter-paragraph">
+                        <p>Terima kasih banyakk yaaa, kamu selalu mau nerima segala kekurangan, kelemahan dan segala
+                            masa lalu yg buruk yg pernah aku lakukan ke kamuuu. Terima kasih banyak yaaa kamu jugaa
+                            selalu baikk ke akuuu.</p>
+                    </div>
+                    <div class="letter-paragraph">
+                        <p>Dedekuuu, ilopyuuuuu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri Foto -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Galeri Kenangan Kita</h2>
+                <p class="section-subtitle">Momen-momen berharga yang tak terlupakan</p>
+
+                <div class="gallery-container">
+                    <div class="gallery-grid" id="galleryGrid">
+                        <!-- Foto-foto akan dimuat via JavaScript -->
+                        <!-- Template untuk setiap foto:
+                        <div class="gallery-item">
+                            <img src="path/to/photo.jpg" class="gallery-photo" alt="Deskripsi foto">
+                            <p class="photo-caption">Caption foto</p>
+                        </div>
+                        -->
+                    </div>
+
+                    <!-- Navigasi Carousel (untuk mobile) -->
+                    <button id="prevBtn" class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button id="nextBtn" class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+
+                    <div id="carouselIndicators" class="carousel-indicators">
+                        <!-- Indikator akan dibuat via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Musik Romantis -->
+        <section id="music" class="music-section">
+            <div class="container">
+                <h2 class="section-title">Musik ini</h2>
+                <p class="section-subtitle">lagu ini menggambarkan kamuu</p>
+
+                <div class="music-player">
+                    <div class="music-info">
+                        <h3>Putar Musik</h3>
+                        <p>kamu kaya judul lagu ini</p>
+                    </div>
+
+                    <div class="music-controls">
+                        <button id="playBtn" class="music-btn"><i class="fas fa-play"></i> Putar</button>
+                        <button id="pauseBtn" class="music-btn"><i class="fas fa-pause"></i> Jeda</button>
+                        <button id="volumeUpBtn" class="music-btn"><i class="fas fa-volume-up"></i> Keras</button>
+                        <button id="volumeDownBtn" class="music-btn"><i class="fas fa-volume-down"></i> Pelan</button>
+                    </div>
+
+                    <div class="volume-indicator">
+                        Volume: <span id="volumeLevel">50%</span>
+                    </div>
+
+                    <p class="music-note">*kalo ngga di puter musiknya nanti kamu aku gigit </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h2 class="footer-title">Selamanya dan Selalu</h2>
+                <p class="footer-text">Dedekuuu, cobaa dehh kamuu klik tombol di bawah ini </p>
+                <button id="footerLoveBtn" class="love-btn footer-love-btn">Jangan lupa klik 💖</button>
+            </div>
+
+            <div class="copyright">
+                Dibuat dengan ❤️ oleh Galuh Alip Fadullah | Dec 2025
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Surat Cinta -->
+    <div id="loveModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close-modal">&times;</span>
+            <h2 class="modal-title">Last</h2>
+            <div class="modal-body">
+                <p>Dedekuuu</p>
+                <p>nggaa kerasaa yaa kita udah berjalan sejauh ini</p>
+                <p>sudah banyak banget maaf yang pernah aku ucapkan dan pernah kamu berikann.</p>
+                <p>Terima kasih banyak yaa dedekuuu .</p>
+                <p class="modal-signature">Desember 2025,<br><strong>Galuh Alip Fadullah</strong></p>
+            </div>
+            <div class="hearts-container">
+                <div class="heart">❤️</div>
+                <div class="heart">💕</div>
+                <div class="heart">💖</div>
+                <div class="heart">💗</div>
+                <div class="heart">💓</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Elemen Audio -->
+    <audio id="romanticMusic" loop>
+        <source src="audio/perfect.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
